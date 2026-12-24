@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Personal Profile Website
 
 ## About
@@ -69,4 +68,4 @@ This is my personal portfolio website.
 
 - HTML5
 - CSS3
->>>>>>> 4fb7b41b059e2812f108cffa2f78289b80ef1b52
+
