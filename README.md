@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Profile Website
 
 ## About
@@ -57,3 +58,15 @@ Name: [Nattanon Wanitchang]
 Email: [titlenattanon@gmail.com]
 
 GitHub: [[Your GitHub URL](https://github.com/nattanon112)]
+=======
+# Personal Profile Website
+
+## About This Project
+
+This is my personal portfolio website.
+
+### Technologies
+
+- HTML5
+- CSS3
+>>>>>>> 4fb7b41b059e2812f108cffa2f78289b80ef1b52
