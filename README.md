@@ -1,19 +1,23 @@
-# Personal Profile Website
 
-## About
+# Personal Portfolio Website
 
-A personal profile website built to introduce myself,
-my education, professional experience, skills, and projects.
+## About This Project
+
+A personal portfolio website built to showcase my professional background, education, work experience, technical skills, and projects.
+
+The website presents my background in Mechatronics Engineering, manufacturing process improvement, and my ongoing learning journey in Data Engineering and Software Development.
 
 ## Features
 
 - Personal introduction
-- Education background
+- Professional summary
 - Work experience
-- Technical skills
+- Education background
+- Technical and professional skills
 - Project portfolio
 - Contact information
-- Responsive layout
+- Multi-page navigation
+- Responsive web design
 
 ## Technologies
 
@@ -27,13 +31,25 @@ my education, professional experience, skills, and projects.
 
 ## Project Structure
 
+```text
 personal-profile/
+│
 ├── index.html
+│
+├── pages/
+│   ├── about.html
+│   ├── experience.html
+│   ├── education.html
+│   ├── skills.html
+│   ├── projects.html
+│   └── contact.html
+│
 ├── css/
 │   └── style.css
-├── images/
+│
 ├── README.md
 └── .gitignore
+```
 
 ## Getting Started
 
@@ -41,31 +57,26 @@ personal-profile/
 
 1. Clone this repository.
 
-   git clone [[YOUR_REPOSITORY_URL](https://github.com/nattanon112/personal-profile.git)]
+```bash
+git clone https://github.com/nattanon112/personal-profile.git
+```
 
-2. Open the project folder.
+2. Navigate to the project folder.
 
-3. Open index.html in your browser.
+```bash
+cd personal-profile
+```
 
-You can also use the VS Code Live Server extension
-if you have installed it.
+3. Open the project using Visual Studio Code.
+
+4. Open `index.html` in your browser.
+
+You can also use the VS Code Live Server extension to run the website locally.
 
 ## Author
 
-Name: [Nattanon Wanitchang]
+**Nattanon Wanitchang**
 
-Email: [titlenattanon@gmail.com]
-
-GitHub: [[Your GitHub URL](https://github.com/nattanon112)]
-=======
-# Personal Profile Website
-
-## About This Project
-
-This is my personal portfolio website.
-
-### Technologies
-
-- HTML5
-- CSS3
-
+- Email: titlenattanon@gmail.com
+- GitHub: [nattanon112](https://github.com/nattanon112)
+- LinkedIn: [Nattanon Wanitchang](https://www.linkedin.com/in/nattanon-wanitchang-6264b9245/)
